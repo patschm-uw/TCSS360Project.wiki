@@ -80,7 +80,7 @@ time.
 
 -	Set up shared spreadsheet for task matrix, updated by at least one team member every week.
 
-Next meeting: 4/16/20 @ 12:30-1:25pm
+Next meeting: 4/16/20 @ 12:30-1:15pm
 
 Facilitator: Kieu
 
