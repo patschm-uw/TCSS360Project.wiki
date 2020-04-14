@@ -1,15 +1,91 @@
 # Meeting 1
+
 Meeting 1 minutes: 4/8/20
+
 Current minute taker: Patrick
+
 Next meeting: 4/14/20, 12:30pm
+
 Next facilitator: Hamza
+
 Next minute taker: Patrick
+
 1. In case of a member taking too much control: everyone or a designated member messages or emails, asking politely for better spread of responsibility.
+
 2. In case of a member missing not pulling weight in project or meeting: formally ask if they can take on a little more for the project, have an “intervention.”
+
 3. In case someone can’t make it to a meeting: Give heads-up if they can’t make it 24-hrs in advance, try to reschedule if needed, adjust meeting length/time accordingly (planning on 2 shorter meetings in a week).
+
 4. Team-related issues: make sure to stay diligent with work, learn github!
 
 Possible team names:
-Keyboard Warriors
+ Keyboard Warriors
 
 # Meeting 2
+
+Meeting 2 minutes: 4/14/20
+
+Start: 12:40pm
+
+End: 1:25pm
+
+Facilitator: Hamza
+
+Minute taker: Patrick
+
+Attendees: Patrick, Hamza, Kieu, Kezeba
+
+Discussion:
+
+Teamwork Document:
+
+-	check email once daily to keep in contact
+
+-	Start thinking about Deliverable 1: what to do, how to get it done
+
+-	If workload is too much for one of us, make sure to contact the team to work out a better distribution
+
+-	Checkups: opportunity to present worries or accomplishments to the team
+
+-	Team Member Evaluation
+
+Client Interview:
+
+-	Home Owner Manual
+
+    o	Info organizer
+
+    o	Information on all appliances
+
+    o	Locally stored
+
+    o	Easily obtainable, removable, replacable
+
+-	Questions for customer:
+
+    o	Is it a mobile app or desktop program or both?
+
+    o	Do we need camera support for image upload?
+
+    o	How do we tag or identify items?
+
+    o	How to add information to program?
+
+    o	How to distribute authorization/permissions: Only home owner is admin?
+
+Decisions: 
+
+-	Meeting roles: Patrick and Hamza for first meeting of the week, Kieu and Kezeba for the second, switch roles every 
+time.
+
+-	Set up shared spreadsheet for task matrix, updated by at least one team member every week.
+
+Next meeting: 4/16/20 @ 12:30-1:25pm
+
+Facilitator: Kieu
+
+Minute taker: Kezeba
+
+To discuss: Deliverable 1 and how to split work, user stories, update on git 
+
+# Meeting 3
