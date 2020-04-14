@@ -37,41 +37,41 @@ Attendees: Patrick, Hamza, Kieu, Kezeba
 
 Discussion:
 
-Teamwork Document:
+  Teamwork Document:
 
--	check email once daily to keep in contact
+  -	check email once daily to keep in contact
 
--	Start thinking about Deliverable 1: what to do, how to get it done
+  -	Start thinking about Deliverable 1: what to do, how to get it done
 
--	If workload is too much for one of us, make sure to contact the team to work out a better distribution
+  -	If workload is too much for one of us, make sure to contact the team to work out a better distribution
 
--	Checkups: opportunity to present worries or accomplishments to the team
+  -	Checkups: opportunity to present worries or accomplishments to the team
 
--	Team Member Evaluation
+  -	Team Member Evaluation
 
-Client Interview:
+  Client Interview:
 
--	Home Owner Manual
+  -	Home Owner Manual
 
-    o	Info organizer
+      o	Info organizer
 
-    o	Information on all appliances
+      o	Information on all appliances
 
-    o	Locally stored
+      o	Locally stored
 
-    o	Easily obtainable, removable, replacable
+      o	Easily obtainable, removable, replacable
 
--	Questions for customer:
+  -	Questions for customer:
 
-    o	Is it a mobile app or desktop program or both?
+      o	Is it a mobile app or desktop program or both?
 
-    o	Do we need camera support for image upload?
+      o	Do we need camera support for image upload?
 
-    o	How do we tag or identify items?
+      o	How do we tag or identify items?
 
-    o	How to add information to program?
+      o	How to add information to program?
 
-    o	How to distribute authorization/permissions: Only home owner is admin?
+      o	How to distribute authorization/permissions: Only home owner is admin?
 
 Decisions: 
 
