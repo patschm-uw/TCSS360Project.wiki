@@ -89,3 +89,33 @@ Minute taker: Kezeba
 To discuss: Deliverable 1 and how to split work, user stories, update on git 
 
 # Meeting 3
+Meeting 3 minutes: 4/16/20
+
+Start Time: 12:30 pm
+
+End Time: 1:20 pm
+
+Facilitator: Kieu
+
+Minute taker: Kezeba
+
+Attendees: Patrick, Hamza, Kieu, Kezeba
+
+Discussion Points:
+
+  -	User stories we gather from the client interview
+
+  -	Go through some Requirement Deliverable points
+
+  -	Ensure all group members have access for group git hub account and able to use some feature
+
+  -	To create and manage group email address account
+
+ 
+Next meeting: 4/21/20 @ 12:30-1:15 pm
+
+Facilitator: Patrick
+
+Minute Taker: Hamza
+
+To discuss: Requirements Deliverable and user stories
