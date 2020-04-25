@@ -159,6 +159,9 @@ Facilitator: Kezeba Yifat
 Minute Taker: Kieu Trinh
 
 To discuss: Progress check and answer any more unknown questions about the Requirement Document.
+
+# Meeting 5
+
 Meeting 4 minutes: 4/23/20
 
 Start Time: 12:30 pm
@@ -192,6 +195,6 @@ Next meeting: 4/28/20 @ 12:30-1:15 pm
 Facilitator: Patrick
 Minute Taker: Hamza
 
-To discuss: Progress check and answer any more unknown questions about the Requirement Document.
+To discuss: Go over the deliverable 1 before turning in
 
 
