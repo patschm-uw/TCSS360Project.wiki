@@ -159,5 +159,39 @@ Facilitator: Kezeba Yifat
 Minute Taker: Kieu Trinh
 
 To discuss: Progress check and answer any more unknown questions about the Requirement Document.
+Meeting 4 minutes: 4/23/20
+
+Start Time: 12:30 pm
+
+End Time: 1:20 pm
+
+Facilitator: Kezeba Yifat
+
+Minute taker: Kieu Trinh
+
+Attendees: Patrick, Hamza, Kieu, Kezeba
+
+Discussion Points:
+
+•	Go over the meeting’s agenda.
+
+•	Go over deliverable 1 assignment
+
+•	Assign task for deliverable 1, create google doc to work together
+
+•	Go over part D in deliverable 1
+
+•	Go over the example for deliverable 1
+
+•	Deciding to go over final draft for deliverable 1 in the next meeting on tuesday before turning in
+
+•	Reminding to do evaluation on canvas
+
+Next meeting: 4/28/20 @ 12:30-1:15 pm
+
+Facilitator: Patrick
+Minute Taker: Hamza
+
+To discuss: Progress check and answer any more unknown questions about the Requirement Document.
 
 
