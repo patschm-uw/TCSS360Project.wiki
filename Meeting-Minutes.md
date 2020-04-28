@@ -198,7 +198,7 @@ Minute Taker: Patrick
 
 To discuss: Go over the deliverable 1 before turning in
 
-#Meeting 6
+# Meeting 6
 
 Meeting 6 minutes: 4/28/20
 
