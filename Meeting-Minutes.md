@@ -198,4 +198,35 @@ Minute Taker: Patrick
 
 To discuss: Go over the deliverable 1 before turning in
 
+#Meeting 6
+
+Meeting 6 minutes: 4/28/20
+
+Start time: 12:37pm
+
+End time: 1:27pm
+
+Facilitator: Hamza
+
+Minute Taker: Patrick
+
+Attendees: Kezeba, Hamza, Patrick, 
+
+Discussion Points:
+
+•	Iteration 0 – About Screen
+
+•	Roles for About Screen: Home window, About window, Version number, about info?
+
+•	Git functionality – figuring things out
+
+•	Good job everyone on deliverable 1!
+
+Next Meeting: 4/30/20 @ 12:30-1:15pm
+
+Facilitator: Hamza
+
+Minute Taker: Patrick
+
+To Discuss: Iteration 0 – cementing roles, evaluation
 
