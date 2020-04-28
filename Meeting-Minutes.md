@@ -192,8 +192,9 @@ Discussion Points:
 
 Next meeting: 4/28/20 @ 12:30-1:15 pm
 
-Facilitator: Patrick
-Minute Taker: Hamza
+Facilitator: Hamza
+
+Minute Taker: Patrick
 
 To discuss: Go over the deliverable 1 before turning in
 
