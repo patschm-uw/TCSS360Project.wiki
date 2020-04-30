@@ -210,7 +210,7 @@ Facilitator: Hamza
 
 Minute Taker: Patrick
 
-Attendees: Kezeba, Hamza, Patrick, 
+Attendees: Kezeba, Hamza, Patrick, Kieu
 
 Discussion Points:
 
