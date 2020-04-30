@@ -230,3 +230,32 @@ Minute Taker: Patrick
 
 To Discuss: Iteration 0 – cementing roles, evaluation
 
+# Meeting 7
+
+Meeting 7 minutes: 4/30/20
+
+Start: 12:30pm
+
+End: 1:15pm
+
+Facilitator: Hamza
+
+Minute Taker: Patrick
+
+Attendees: Hamza, Patrick, Kezeba, Kieu
+
+Discussion Points:
+
+•	About screen prototype
+
+•	Roles for about screen: Hamza-home window, Kezeba-about window, Kieu- version number, Patrick-testing
+
+•	More git testing
+
+Next Meeting: 5/5/20 @ 12:30–1:15pm
+
+Facilitator: Hamza
+
+Minute Taker: Patrick
+
+To discuss: About Window, Check-in 2
