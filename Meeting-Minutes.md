@@ -259,3 +259,27 @@ Facilitator: Hamza
 Minute Taker: Patrick
 
 To discuss: About Window, Check-in 2
+
+# Check-in 2 Meeting
+
+Check-in 2 meeting: 5/4/20
+
+Start: 2:00pm
+
+End: 2:54pm
+
+Facilitator: Hamza
+
+Minute-Taker: Patrick
+
+Attendees: Patrick, Hamza, Kieu, Kezeba
+
+Discussion: 
+
+-	preparing check-in 2 for class:
+
+-	User story: As an app owner, I want a upload functionality so that I can upload different file categories.
+
+-	Created a System Sequence Diagram and Domain Model Diagram
+
+# Meeting 8 - 5/5/20
