@@ -1,6 +1,24 @@
-# Meeting 1
+# Contents:
 
-Meeting 1 minutes: 4/8/20
+[* Meeting 1](https://github.com/patschm-uw/TCSS360Project/wiki/Meeting-Minutes/_edit#meeting-1-4820)
+
+[* Meeting 2](https://github.com/patschm-uw/TCSS360Project/wiki/Meeting-Minutes/_edit#meeting-2-41420)
+
+[* Meeting 3](https://github.com/patschm-uw/TCSS360Project/wiki/Meeting-Minutes/_edit#meeting-3-41620)
+
+[* Meeting 4](https://github.com/patschm-uw/TCSS360Project/wiki/Meeting-Minutes/_edit#meeting-4-42120)
+
+[* Meeting 5](https://github.com/patschm-uw/TCSS360Project/wiki/Meeting-Minutes/_edit#meeting-5-42320)
+
+[* Meeting 6](https://github.com/patschm-uw/TCSS360Project/wiki/Meeting-Minutes/_edit#meeting-6-42820)
+
+[* Meeting 7](https://github.com/patschm-uw/TCSS360Project/wiki/Meeting-Minutes/_edit#meeting-7-43020)
+
+[* Check-in 2](https://github.com/patschm-uw/TCSS360Project/wiki/Meeting-Minutes/_edit#check-in-2-meeting-5420)
+
+[* Meeting 8](https://github.com/patschm-uw/TCSS360Project/wiki/Meeting-Minutes/_edit#meeting-8---5520)
+
+# Meeting 1: 4/8/20
 
 Current minute taker: Patrick
 
@@ -21,9 +39,7 @@ Next minute taker: Patrick
 Possible team names:
  Keyboard Warriors
 
-# Meeting 2
-
-Meeting 2 minutes: 4/14/20
+# Meeting 2: 4/14/20
 
 Start: 12:40pm
 
@@ -88,8 +104,7 @@ Minute taker: Kezeba
 
 To discuss: Deliverable 1 and how to split work, user stories, update on git 
 
-# Meeting 3
-Meeting 3 minutes: 4/16/20
+# Meeting 3: 4/16/20
 
 Start Time: 12:30 pm
 
@@ -120,9 +135,7 @@ Minute Taker: Hamza
 
 To discuss: Requirements Deliverable and user stories
 
-# Meeting 4
-
-Meeting 4 minutes: 4/21/20
+# Meeting 4: 4/21/20
 
 Start Time: 12:30 pm
 
@@ -160,9 +173,7 @@ Minute Taker: Kieu Trinh
 
 To discuss: Progress check and answer any more unknown questions about the Requirement Document.
 
-# Meeting 5
-
-Meeting 5 minutes: 4/23/20
+# Meeting 5: 4/23/20
 
 Start Time: 12:30 pm
 
@@ -198,9 +209,7 @@ Minute Taker: Patrick
 
 To discuss: Go over the deliverable 1 before turning in
 
-# Meeting 6
-
-Meeting 6 minutes: 4/28/20
+# Meeting 6: 4/28/20
 
 Start time: 12:37pm
 
@@ -230,9 +239,7 @@ Minute Taker: Patrick
 
 To Discuss: Iteration 0 – cementing roles, evaluation
 
-# Meeting 7
-
-Meeting 7 minutes: 4/30/20
+# Meeting 7: 4/30/20
 
 Start: 12:30pm
 
@@ -260,9 +267,7 @@ Minute Taker: Patrick
 
 To discuss: About Window, Check-in 2
 
-# Check-in 2 Meeting
-
-Check-in 2 meeting: 5/4/20
+# Check-in 2 Meeting: 5/4/20
 
 Start: 2:00pm
 
@@ -283,3 +288,49 @@ Discussion:
 -	Created a System Sequence Diagram and Domain Model Diagram
 
 # Meeting 8 - 5/5/20
+
+Start: 12:35pm
+
+End: 1:15pm
+
+Facilitator: Hamza
+
+Minute-Taker: Patrick
+
+Attendees: Hamza, Patrick, Kezeba, Kieu
+
+Discussion:
+
+*	Takeaways from Check-in 2
+
+	-	Our project
+
+		*	We have too much focus on what we want, not how we are going to do it
+
+		*	We need a better idea of class inner workings, not just general attributes
+
+		*	We need to figure out which classes we need and what they need to do
+
+		*	Implementation details need to be worked out
+
+	-	more focus on inner workings of the project, not just the surface-level
+
+	-	Get a better broad scope or view of the project, not just focus on one aspect
+
+	-	Revise class diagram – more info on class relations, variables, and methods (make sure to avoid god classes)
+
+*	Notes on other teams:
+
+	-	Others had better idea of how to properly execute the class diagram
+
+	-	Others had good focus on their databases, file systems, and other back-end resources
+
+*	Started diagram revisions
+
+Next Meeting – 5/7/20 @ 12:30-1:15pm
+
+Facilitator: Hamza
+
+Minute-Taker: Patrick
+
+To discuss: Diagram revision
