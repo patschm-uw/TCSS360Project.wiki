@@ -18,6 +18,8 @@
 
 [* Meeting 8](https://github.com/patschm-uw/TCSS360Project/wiki/Meeting-Minutes/#meeting-8---5520)
 
+[* Meeting 9](https://github.com/patschm-uw/TCSS360Project/wiki/Meeting-Minutes/#meeting-9---5720)
+
 # Meeting 1: 4/8/20
 
 Current minute taker: Patrick
@@ -334,3 +336,31 @@ Facilitator: Hamza
 Minute-Taker: Patrick
 
 To discuss: Diagram revision
+
+# Meeting 9 - 5/7/20
+
+Start: 12:30pm
+
+End: 1:25pm
+
+Facilitator: Hamza
+
+Minute-Taker: Patrick
+
+Attendees: Kezeba, Kieu, Hamza, Patrick
+
+Discussed:
+
+* Redesigned our system sequence and domain model diagrams from check-in 2
+
+* Added US02 and US03 to the domain model and added their own SSD’s
+
+Next Meeting: 5/12/20 @ 12:30-1:15pm
+
+Facilitator: Hamza
+
+Minute-Taker: Patrick
+
+To Discuss: Check-in 3 and Deliverable 2
+
+# Meeting 10 - 5/12/20
