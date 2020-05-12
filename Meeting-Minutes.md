@@ -20,6 +20,8 @@
 
 [* Meeting 9](https://github.com/patschm-uw/TCSS360Project/wiki/Meeting-Minutes/#meeting-9---5720)
 
+[*Meeting 10](https://github.com/patschm-uw/TCSS360Project/wiki/Meeting-Minutes/#meeting-10---51220)
+
 # Meeting 1: 4/8/20
 
 Current minute taker: Patrick
