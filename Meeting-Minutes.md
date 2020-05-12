@@ -359,7 +359,7 @@ Next Meeting: 5/12/20 @ 12:30-1:15pm
 
 Facilitator: Hamza
 
-Minute-Taker: Patrick
+Minute-Taker: Kieu
 
 To Discuss: Check-in 3 and Deliverable 2
 
