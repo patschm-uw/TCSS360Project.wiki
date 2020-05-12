@@ -1,26 +1,26 @@
 # Contents:
 
-[* Meeting 1](https://github.com/patschm-uw/TCSS360Project/wiki/Meeting-Minutes/#meeting-1-4820)
+[- Meeting 1](https://github.com/patschm-uw/TCSS360Project/wiki/Meeting-Minutes/#meeting-1-4820)
 
-[* Meeting 2](https://github.com/patschm-uw/TCSS360Project/wiki/Meeting-Minutes/#meeting-2-41420)
+[- Meeting 2](https://github.com/patschm-uw/TCSS360Project/wiki/Meeting-Minutes/#meeting-2-41420)
 
-[* Meeting 3](https://github.com/patschm-uw/TCSS360Project/wiki/Meeting-Minutes/#meeting-3-41620)
+[- Meeting 3](https://github.com/patschm-uw/TCSS360Project/wiki/Meeting-Minutes/#meeting-3-41620)
 
-[* Meeting 4](https://github.com/patschm-uw/TCSS360Project/wiki/Meeting-Minutes/#meeting-4-42120)
+[- Meeting 4](https://github.com/patschm-uw/TCSS360Project/wiki/Meeting-Minutes/#meeting-4-42120)
 
-[* Meeting 5](https://github.com/patschm-uw/TCSS360Project/wiki/Meeting-Minutes/#meeting-5-42320)
+[- Meeting 5](https://github.com/patschm-uw/TCSS360Project/wiki/Meeting-Minutes/#meeting-5-42320)
 
-[* Meeting 6](https://github.com/patschm-uw/TCSS360Project/wiki/Meeting-Minutes/#meeting-6-42820)
+[- Meeting 6](https://github.com/patschm-uw/TCSS360Project/wiki/Meeting-Minutes/#meeting-6-42820)
 
-[* Meeting 7](https://github.com/patschm-uw/TCSS360Project/wiki/Meeting-Minutes/#meeting-7-43020)
+[- Meeting 7](https://github.com/patschm-uw/TCSS360Project/wiki/Meeting-Minutes/#meeting-7-43020)
 
-[* Check-in 2](https://github.com/patschm-uw/TCSS360Project/wiki/Meeting-Minutes/#check-in-2-meeting-5420)
+[- Check-in 2](https://github.com/patschm-uw/TCSS360Project/wiki/Meeting-Minutes/#check-in-2-meeting-5420)
 
-[* Meeting 8](https://github.com/patschm-uw/TCSS360Project/wiki/Meeting-Minutes/#meeting-8---5520)
+[- Meeting 8](https://github.com/patschm-uw/TCSS360Project/wiki/Meeting-Minutes/#meeting-8---5520)
 
-[* Meeting 9](https://github.com/patschm-uw/TCSS360Project/wiki/Meeting-Minutes/#meeting-9---5720)
+[- Meeting 9](https://github.com/patschm-uw/TCSS360Project/wiki/Meeting-Minutes/#meeting-9---5720)
 
-[* Meeting 10](https://github.com/patschm-uw/TCSS360Project/wiki/Meeting-Minutes/#meeting-10---51220)
+[- Meeting 10](https://github.com/patschm-uw/TCSS360Project/wiki/Meeting-Minutes/#meeting-10---51220)
 
 # Meeting 1: 4/8/20
 
