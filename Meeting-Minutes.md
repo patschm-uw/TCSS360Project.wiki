@@ -366,3 +366,24 @@ Minute-Taker: Kieu
 To Discuss: Check-in 3 and Deliverable 2
 
 # Meeting 10 - 5/12/20
+Start: 12:30pm
+
+End: 1:25pm
+
+Facilitator: Hamza
+
+Minute-Taker: Kieu
+
+Attendees: Kezeba, Kieu, Hamza, Patrick
+Discussed:
+* Completed check in 3
+* Go through each group's diagrams 
+* comments and question each diagrams
+* Design what to do in the next meeting: Deliverable 2
+Next Meeting: 5/14/20 @ 12:30-1:15pm
+
+Facilitator: Hamza
+
+Minute-Taker: Kieu
+
+To Discuss: Check-in 3 and Deliverable 2
