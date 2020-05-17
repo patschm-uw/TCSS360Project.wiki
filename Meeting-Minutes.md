@@ -385,5 +385,27 @@ Next Meeting: 5/14/20 @ 12:30-1:15pm
 Facilitator: Hamza
 
 Minute-Taker: Kieu
+To Discuss: Check-in 3 and Deliverable 2
+
+# Meeting 11 - 5/14/20
+Start: 12:30pm
+
+End: 1:25pm
+
+Facilitator: Hamza
+
+Minute-Taker: Kieu
+
+Attendees: Kezeba, Kieu, Hamza, Patrick
+Discussed:
+* Modify our class diagram
+* Go Over deliverable 3 
+* Divide everyone part for deliverable3
+* Create team shre document
+Next Meeting: 5/19/20 @ 12:30-1:15pm
+
+Facilitator: Hamza
+
+Minute-Taker: Kieu
 
 To Discuss: Check-in 3 and Deliverable 2
