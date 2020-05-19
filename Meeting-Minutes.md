@@ -411,3 +411,32 @@ Facilitator: Hamza
 Minute-Taker: Kieu
 
 To Discuss: Check-in 3 and Deliverable 2
+
+# Meeting 12 - 5/19/20
+Start: 12:30pm
+
+End: 1:15pm
+
+Facilitator: Hamza
+
+Minute-Taker: Kezeba
+
+Attendees: Kezeba, Kieu, Hamza, Patrick
+Discussed:
+* Go over Data Iteration 
+* Go over Design pattern
+* Divide tasks for deliverable 3 (coding)
+  * Hamza - Setting window
+  * Kieu - Upload Box/PDF submission document 
+  * Kezeba - Import window
+  * Patrick - Export window
+
+Next Meeting: 5/21/20 @ 12:30-1:15 pm
+
+Facilitator: Hamza
+
+Minute-Taker: Kezeba
+
+To Discuss: Focus on the functioning aspect of the code.
+           - Data Iteration 
+
