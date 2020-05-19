@@ -439,7 +439,4 @@ Facilitator: Hamza
 
 Minute-Taker: Kezeba
 
-To Discuss: 
-         * Focus on the functioning aspect of the code.
-         * Data Iteration 
-
+To Discuss: Focus on the functioning aspect of the code and Data Iteration 
