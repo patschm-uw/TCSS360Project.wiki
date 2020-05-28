@@ -26,6 +26,10 @@
 
 [- Meeting 12](https://github.com/patschm-uw/TCSS360Project/wiki/Meeting-Minutes#meeting-12---51920)
 
+[- Meeting 15](https://github.com/patschm-uw/TCSS360Project/wiki/Meeting-Minutes#meeting-15---52820)
+
+[- Meeting 16](https://github.com/patschm-uw/TCSS360Project/wiki/Meeting-Minutes#meeting-16---6220)
+
 # Meeting 1: 4/8/20
 
 Current minute taker: Patrick
@@ -440,3 +444,35 @@ Facilitator: Hamza
 Minute-Taker: Kezeba
 
 To Discuss: Focus on the functioning aspect of the code and Data Iteration 
+
+# Meeting 15 - 5/28/20
+
+Start: 12:30pm
+
+End: 1:15pm
+
+Facilitator: Hamza
+
+Minute-Taker: Patrick
+
+Attendees: Kezeba, Kieu, Hamza, Patrick
+
+Discussed:
+
+* Check-in 4
+  - Kieu – finish upload functionality (with help from Patrick?)
+  - Patrick – upload final post for check-in
+  - Hamza – prepare checklist
+  - Kezeba – respond to other teams’ posts (with help from others)
+* Deliverable 3
+  - Home window, upload, download, settings, search, and more?
+
+Next Meeting: 6/2/20 @ 12:30pm
+
+Facilitator: Kieu
+
+Minute-Taker: Kezeba
+
+To Discuss: More Deliverable 3!
+
+# Meeting 16 - 6/2/20
