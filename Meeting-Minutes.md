@@ -29,6 +29,7 @@
 [- Meeting 15](https://github.com/patschm-uw/TCSS360Project/wiki/Meeting-Minutes#meeting-15---52820)
 
 [- Meeting 16](https://github.com/patschm-uw/TCSS360Project/wiki/Meeting-Minutes#meeting-16---6220)
+
 [- Meeting 17](https://github.com/patschm-uw/TCSS360Project/wiki/Meeting-Minutes#meeting-11---6420)
 
 # Meeting 1: 4/8/20
