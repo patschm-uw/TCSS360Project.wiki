@@ -30,7 +30,7 @@
 
 [- Meeting 16](https://github.com/patschm-uw/TCSS360Project/wiki/Meeting-Minutes#meeting-16---6220)
 
-[- Meeting 17](https://github.com/patschm-uw/TCSS360Project/wiki/Meeting-Minutes#meeting-11---6420)
+[- Meeting 17](https://github.com/patschm-uw/TCSS360Project/wiki/Meeting-Minutes#meeting-11---6920)
 
 # Meeting 1: 4/8/20
 
@@ -478,3 +478,28 @@ Minute-Taker: Kezeba
 To Discuss: More Deliverable 3!
 
 # Meeting 16 - 6/2/20
+Start: 12:30pm
+
+End: 1:20pm
+
+Facilitator: Kieu
+
+Minute-Taker: kezeba
+
+Attendees: Kezeba, Kieu, Hamza, Patrick
+
+Discussed:
+
+* Dividing tasks for team presentation 
+  - Kieu – Introduction
+  - Patrick – code and application demo
+  - Hamza – user stories
+  - Kezeba – diagram and non functional requirement
+
+Next Meeting: 6/9/20 @ 12:30 pm
+
+Facilitator: Kieu
+
+Minute-Taker: Kezeba
+
+To Discuss: divide tasks for code implementation  
