@@ -503,3 +503,4 @@ Facilitator: Kieu
 Minute-Taker: Kezeba
 
 To Discuss: divide tasks for code implementation  
+# Meeting 17 - 6/9/20
