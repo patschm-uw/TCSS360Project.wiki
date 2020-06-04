@@ -32,6 +32,8 @@
 
 [- Meeting 17](https://github.com/patschm-uw/TCSS360Project/wiki/Meeting-Minutes#meeting-17---6420)
 
+[- Meeting 18](https://github.com/patschm-uw/TCSS360Project/wiki/Meeting-Minutes#meeting-18---6920)
+
 # Meeting 1: 4/8/20
 
 Current minute taker: Patrick
@@ -504,3 +506,32 @@ Minute-Taker: Kezeba
 
 To Discuss: divide tasks for code implementation  
 # Meeting 17 - 6/4/20
+
+Start: 12:40
+
+End: 1:30
+
+Facilitator: Hamza
+
+Minute-taker: Patrick
+
+Attendees: Hamza, Patrick, Kieu, Kezeba
+
+Discussed: 
+
+* Finalizing design of project
+* Duties:
+   - Kezeba – Home Window – room functionality
+   - Hamza – RoomList/search - settings
+   - Patrick – download/delete - room
+   - Kieu – update upload – item
+* Deliverable 3
+
+Next Meeting: 6/9/20
+
+Facilitator: Hamza
+
+Minute-taker: Patrick
+
+To Discuss: Finishing project and Deliverable 3
+# Meeting 18 - 6/9/20
