@@ -534,4 +534,24 @@ Facilitator: Hamza
 Minute-taker: Patrick
 
 To Discuss: Finishing project and Deliverable 3
+
 # Meeting 18 - 6/9/20
+
+Start: 12:30pm
+
+End: 1:00pm
+
+Facilitator: Hamza
+
+Minute-taker: Patrick
+
+Attendees: Kieu, Kezeba, Hamza, Patrick
+
+Discussed:
+- Finishing the project
+- Starting on deliverable 3 document:
+* Everyone: Finishing touches, Javadocs
+* Kieu: How to run application
+* Kezeba: Home/Upload tests
+* Hamza: Cover, intro, ToC, requirements addressed, emergency contact
+* Patrick: Contributions, Room/Item Tests, Emergency contact
