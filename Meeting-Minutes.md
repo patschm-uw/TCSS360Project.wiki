@@ -556,4 +556,4 @@ Discussed:
    - Hamza: Cover, intro, ToC, requirements addressed, emergency contact
    - Patrick: Contributions, Room/Item Tests, Emergency contact
 
-That's it! Thanks everyone for your hard work!
+That's all! Thanks everyone for your hard work!
